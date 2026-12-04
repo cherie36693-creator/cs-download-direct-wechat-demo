@@ -1,0 +1,30 @@
+{
+  "title": "智慧园区合作方案",
+  "kind": "preset-demo-fixtures",
+  "onlineConversion": false,
+  "pages": 6,
+  "imagePages": [
+    1
+  ],
+  "description": "演示数据，不对应真实客户或项目。",
+  "files": {
+    "sample.docx": 37825,
+    "sample.pdf": 62585,
+    "sample.png": 143750,
+    "sample.pptx": 40107,
+    "sample.xlsx": 13909,
+    "thumb.png": 8830,
+    "preview-ppt.png": 61991,
+    "preview-excel.png": 47399,
+    "preview-word.png": 59073
+  },
+  "previews": {
+    "sourcePage": 1,
+    "kind": "rendered-from-download-fixtures",
+    "pdf": "sample.png",
+    "pic": "sample.png",
+    "word": "preview-word.png",
+    "excel": "preview-excel.png",
+    "ppt": "preview-ppt.png"
+  }
+}

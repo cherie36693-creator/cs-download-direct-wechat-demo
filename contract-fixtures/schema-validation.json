@@ -1,0 +1,35 @@
+{
+  "status": "ok",
+  "validator": "Ajv 6.12.6; shared draft-07 vocabulary; original schema constraints retained",
+  "originalPythonFormatter": "not run: jsonschema unavailable",
+  "results": [
+    {
+      "fixture": "quickread",
+      "skill": "contract-quickread",
+      "component": "ContractSummaryPanel",
+      "businessSchema": "pass",
+      "catalogModel": "pass"
+    },
+    {
+      "fixture": "duty",
+      "skill": "contract-duty",
+      "component": "ContractPerformancePanel",
+      "businessSchema": "pass",
+      "catalogModel": "pass"
+    },
+    {
+      "fixture": "review-buyer",
+      "skill": "contract-review",
+      "component": "ContractRiskPanel",
+      "businessSchema": "pass",
+      "catalogModel": "pass"
+    },
+    {
+      "fixture": "review-seller",
+      "skill": "contract-review",
+      "component": "ContractRiskPanel",
+      "businessSchema": "pass",
+      "catalogModel": "pass"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "status": "ok",
+  "source": "/contract-fixtures/source-contract.docx",
+  "source_sha256": "649813ec72b235b4bd425c38830d44af86902c348be334228a125f50065c1fba",
+  "clausesMatchDemo": true,
+  "schemaValidation": {
+    "status": "ok",
+    "validator": "Ajv 6.12.6; shared draft-07 vocabulary; original schema constraints retained",
+    "originalPythonFormatter": "not run: jsonschema unavailable",
+    "results": [
+      {
+        "fixture": "quickread",
+        "skill": "contract-quickread",
+        "component": "ContractSummaryPanel",
+        "businessSchema": "pass",
+        "catalogModel": "pass"
+      },
+      {
+        "fixture": "duty",
+        "skill": "contract-duty",
+        "component": "ContractPerformancePanel",
+        "businessSchema": "pass",
+        "catalogModel": "pass"
+      },
+      {
+        "fixture": "review-buyer",
+        "skill": "contract-review",
+        "component": "ContractRiskPanel",
+        "businessSchema": "pass",
+        "catalogModel": "pass"
+      },
+      {
+        "fixture": "review-seller",
+        "skill": "contract-review",
+        "component": "ContractRiskPanel",
+        "businessSchema": "pass",
+        "catalogModel": "pass"
+      }
+    ]
+  },
+  "originalScripts": [
+    "export_annotation.py",
+    "verify_annotated_docx.py"
+  ],
+  "docxCompatibility": "Package relationships use default namespace; semantically unchanged; verified after normalization",
+  "originalPythonFormatter": "not run: jsonschema unavailable",
+  "reviews": {
+    "buyer": {
+      "docx": "/contract-fixtures/buyer/annotation.docx",
+      "markdown": "/contract-fixtures/buyer/annotation.md",
+      "docxFileId": "buyer/annotation.docx",
+      "mdFileId": "buyer/annotation.md",
+      "riskCount": 3,
+      "commentCount": 3,
+      "matchedCount": 3,
+      "rangeVerifiedCount": 3,
+      "markdownLocatedCount": 3,
+      "verified": true
+    },
+    "seller": {
+      "docx": "/contract-fixtures/seller/annotation.docx",
+      "markdown": "/contract-fixtures/seller/annotation.md",
+      "docxFileId": "seller/annotation.docx",
+      "mdFileId": "seller/annotation.md",
+      "riskCount": 3,
+      "commentCount": 3,
+      "matchedCount": 3,
+      "rangeVerifiedCount": 3,
+      "markdownLocatedCount": 3,
+      "verified": true
+    }
+  }
+}

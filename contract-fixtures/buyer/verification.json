@@ -1,0 +1,58 @@
+{
+  "status": "ok",
+  "ok": true,
+  "errors": [],
+  "source_docx_sha256": "649813ec72b235b4bd425c38830d44af86902c348be334228a125f50065c1fba",
+  "audit_json_sha256": "a26166bf548d6a8065ae264774e4164b6d2e17d001a445bf733b3e2485cd298f",
+  "annotated_docx_sha256": "1e2f61bcb409a69a554347290f8b92020bc32962347c74770e1628cee4cb6e21",
+  "risk_count": 3,
+  "comment_count": 3,
+  "comment_body_verified_count": 3,
+  "range_verified_count": 3,
+  "highlight_verified_count": 3,
+  "delete_expected_count": 0,
+  "delete_verified_count": 0,
+  "cross_paragraph_range_count": 0,
+  "comments_relationship_count": 1,
+  "comments_content_type_count": 1,
+  "package_check": {
+    "source_unique_members": true,
+    "output_unique_members": true,
+    "missing_members": [],
+    "unexpected_members": [],
+    "changed_unexpected_members": [],
+    "preserved": true
+  },
+  "elapsed_seconds": 0.016876,
+  "preservation_check": {
+    "ok": true,
+    "errors": [],
+    "body_text_unchanged": true,
+    "body_formatting_preserved": true,
+    "highlight_preserved": true,
+    "highlight_and_strike_exact": true,
+    "existing_comment_count": 0,
+    "preserved_comment_count": 0,
+    "quote_range_verified_ids": [
+      1,
+      2,
+      3
+    ],
+    "projected_risks": {},
+    "recovered_risks": {}
+  },
+  "aigc_check": {
+    "ok": true,
+    "errors": [],
+    "part": "docProps/custom.xml",
+    "produce_id": "d596de08-50e9-41c5-ae32-64ffd7e7af9a:82edd797-f072-4422-ad26-2787e04d01fc"
+  },
+  "preserved_comment_count": 0,
+  "new_comment_count": 3,
+  "risk_comment_ids": [
+    "0",
+    "1",
+    "2"
+  ],
+  "reference_only_ids": []
+}

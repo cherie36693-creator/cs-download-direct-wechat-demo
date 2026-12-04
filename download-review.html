@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="分享站 PDF 下载一键登录评审 Demo，包含可操作界面、场景规则和实验说明。">
+    <title>分享站下载弹窗接Google一键登录&amp;各场景弹窗样式适配</title>
+    <script type="module" crossorigin src="/assets/download-review-j8Pt7OGc.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/modulepreload-polyfill-B5Qt9EMX.js">
+    <link rel="modulepreload" crossorigin href="/assets/flow-okD4TyT4.js">
+    <link rel="stylesheet" crossorigin href="/assets/download-review-Dj3lZ76T.css">
+  </head>
+  <body>
+    <header class="review-top">
+      <a class="review-brand" href="/download-review.html" aria-label="返回 PDF 下载 Demo 首页">
+        <span class="review-logo" aria-hidden="true">CS</span>
+        <span><b>分享站下载弹窗接Google一键登录&amp;各场景弹窗样式适配</b></span>
+      </a>
+      <div class="review-meta"><span>2026.12.01</span></div>
+    </header>
+    <div class="review-layout">
+      <aside class="review-sidebar">
+        <nav class="review-primary-nav" aria-label="评审内容">
+          <button type="button" data-page="background">项目背景与目标</button>
+          <button type="button" data-page="full">完整 Demo</button>
+          <button type="button" data-page="measurement">埋点与效果验证</button>
+        </nav>
+        <div class="section-label">场景导航</div>
+        <nav class="review-scenes" aria-label="下载评审场景">
+          <button type="button" data-scene="google"><small>01 / 分享站 · PDF</small><b>单文档下载</b></button>
+          <button type="button" data-scene="web-single"><small>02 / 网页版、桌面端</small><b>单文档下载</b></button>
+          <button type="button" data-scene="multi-single"><small>03 / 分享站 · PDF</small><b>多文档下载单个文档</b></button>
+          <button type="button" data-scene="multi-multiple"><small>04 / 分享站</small><b>多文档下载多个文档</b></button>
+        </nav>
+      </aside>
+      <main class="review-main" id="reviewMain">
+        <section id="reviewReadingPage" class="reading-page" hidden></section>
+        <section id="reviewScenarioPage" aria-labelledby="sceneTitle">
+          <header class="review-scene-head">
+            <div><p class="scene-code" id="sceneCode"></p><h1 id="sceneTitle"></h1><p class="scene-description" id="sceneDescription"></p></div>
+            <div class="review-actions"><div id="outsideCases" class="outside-cases"><select id="demoBrowser" aria-label="浏览器环境"><option value="google">全球 Google 浏览器</option><option value="other">全球非 Google 浏览器</option><option value="china-other">中国非微信环境</option></select><select id="demoPlatform" aria-label="平台"><option value="web">网页版</option><option value="desktop">桌面端</option></select><select id="demoDocumentMode" aria-label="文档场景"><option value="single">单文档</option><option value="multi">多文档单个下载</option></select></div><button type="button" id="resetScene">重置本场景</button></div>
+          </header>
+          <div class="review-frame-wrap">
+            <iframe id="reviewFrame" title="PDF 下载交互演示" allow="clipboard-write"></iframe>
+            <p id="reviewLoading" role="status">正在准备场景…</p>
+          </div>
+          <section id="reviewFlowRules" class="review-flow-rules" aria-labelledby="rulesTitle">
+            <header class="prd-heading"><div><p class="section-eyebrow">需求说明</p><h2 id="rulesTitle"></h2></div></header>
+            <div id="reviewPrd"></div>
+          </section>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>

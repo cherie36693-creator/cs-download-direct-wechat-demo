@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: cs-download-direct-wechat-demo
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
+    headers:
+      - path: /*.html
+        name: Cache-Control
+        value: no-store
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /download-demo/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /demo/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /cmaps/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /standard_fonts/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
+      - path: /pdf.worker.js
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
