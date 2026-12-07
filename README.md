@@ -3,4 +3,4 @@
 独立的 Render 静态站点部署包，入口为 `/download-direct.html`。
 
 默认首页会跳转到：
-`/download-direct.html?scene=outside&browser=china-other&scenario=wechat-authorized`
+`/download-direct.html?scene=outside&browser=china-other`（默认选中第一个「微信已授权」场景）
